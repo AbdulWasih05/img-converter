@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+
+# Ignore image files (PNG, JPG, JPEG) anywhere in the repo
+*.png
+*.PNG
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.pdf
+
+# Optional common files
+.env
+package-lock.json
+yarn.lock
+
